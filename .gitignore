@@ -1,0 +1,45 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.VC.opendb
+
+# ReSharper / Rider
+_ReSharper*/
+*.DotSettings.user
+
+# NuGet
+packages/
+!packages/build/
+*.nupkg
+*.snupkg
+
+# Test and coverage output
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+
+# Publish output
+publish/
+artifacts/
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
